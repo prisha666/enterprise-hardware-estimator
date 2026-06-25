@@ -1,6 +1,6 @@
 🏢 Enterprise Hardware Procurement Estimator
 
-🌐 Live Demo: Click here to access the live application
+🌐 Live Demo: [Click here to access the live application](https://enterprise-hardware-estimator-ntebzfmftdrpmdnisgwrlz.streamlit.app/)
 
 A robust, end-to-end Machine Learning web application designed to predict the market value of B2B workstations and corporate laptops based on detailed hardware specifications.
 
